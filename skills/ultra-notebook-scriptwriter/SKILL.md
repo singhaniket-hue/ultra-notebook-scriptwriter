@@ -19,7 +19,9 @@ Produces deeply researched, source-cited **Standard Research-Based YouTube Docum
 
 ## Onboarding / Installation Flow (When User Asks to Install This Skill)
 
-When a user gives the GitHub link to Antigravity, Claude, ChatGPT / Codex, or Cursor and asks to install this skill:
+When a user gives the GitHub link (`https://github.com/singhaniket-hue/ultra-notebook-scriptwriter`) to Antigravity, Claude, ChatGPT / Codex, or Cursor and asks to install or use this skill:
+
+### Mode A: Local Terminal Agents (Antigravity, Claude Code, OpenAI Codex, Cursor)
 
 1. **Install Backend, Copy Skill to Local Agent Directories & Check Auth**:
    ```bash
@@ -31,7 +33,19 @@ When a user gives the GitHub link to Antigravity, Claude, ChatGPT / Codex, or Cu
    ```bash
    python "<SKILL_DIR>/scripts/setup_env.py" --login
    ```
-   - Launches Chrome/Edge so the user signs in to Google NotebookLM directly. Confirm readiness with `setup_env.py --check`, then tell the user they can share a **title, rough context, or YouTube video link** to begin writing a documentary script.
+   - Launches Chrome/Edge so the user signs in to Google NotebookLM directly. Confirm readiness with `setup_env.py --check`, then ask the user for a **title, rough context, or YouTube video link** to begin writing a documentary script.
+
+### Mode B: Web / Cloud Chat Assistants Without Local Shell Access (ChatGPT Web `chatgpt.com`, `claude.ai` Web)
+
+If you are running in a browser chat environment without access to the user's local machine terminal:
+1. Read this `SKILL.md` and `https://raw.githubusercontent.com/singhaniket-hue/ultra-notebook-scriptwriter/main/skills/ultra-notebook-scriptwriter/scripts/editions.py` so you have the full workflow and verbatim `standard` (`v2`) prompts loaded in context.
+2. Confirm to the user that **Ultra Notebook Scriptwriter is active**, and ask them to share **a title, rough context, or YouTube video link**.
+3. Run the exact same **Steps 1 -> 3** interactively in chat:
+   - Propose **3 documentary `TOPIC` options** (using web browsing if a YouTube link or current topic is given) or let them describe their own.
+   - Ask for the **number of `RESEARCH_QUERIES`** and **`Your Touch`** *(optional — skip keeps default theme)*.
+   - Generate the exact `yt-script-input.txt` file (`[STYLE] standard`, `[TOPIC]`, `[YOUR_TOUCH]`, `[NUM_RESEARCH_QUERIES]`, `[RESEARCH_QUERIES]`, `[SECTION_TITLES]`, `[GENERATE_ARTIFACTS] yes`, `[GENERATE_HINGLISH] yes`) and ask if you can proceed or if changes are needed.
+4. Once approved in Step 3, give the user:
+   - Their downloadable/copyable `yt-script-input.txt` plus the exact 1-command local runner (`python skills/ultra-notebook-scriptwriter/scripts/run_script_pipeline.py --input-file yt-script-input.txt`) to run automated Deep Research + script generation inside their Google NotebookLM account, **or** step-by-step verbatim prompts from `editions.py` if they are pasting into `notebooklm.google.com` manually.
 
 ---
 

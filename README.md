@@ -4,13 +4,23 @@ End-to-end, **Deep-Research-first YouTube Documentary Scriptwriting Skill & Plug
 
 ---
 
-## One-Prompt Install (Paste Into Claude, ChatGPT, Antigravity, or Cursor)
+## One-Prompt Install (Paste Into ChatGPT, Claude, Antigravity, or Cursor)
 
 Just send this repository link to your AI assistant and say:
 
-> **"Install this skill from `https://github.com/singhaniket-hue/ultra-notebook-scriptwriter` and verify NotebookLM readiness."**
+> **"Install and activate this skill from `https://github.com/singhaniket-hue/ultra-notebook-scriptwriter`"**
 
-### Exact Commands for AI Agents Installing This Skill
+### Direct Raw Skill Manifests (For ChatGPT Web `chatgpt.com` & Cloud Chat Browsing)
+
+- **Skill Instructions (`SKILL.md`)**: `https://raw.githubusercontent.com/singhaniket-hue/ultra-notebook-scriptwriter/main/skills/ultra-notebook-scriptwriter/SKILL.md`
+- **Verbatim Standard v2 Prompts (`editions.py`)**: `https://raw.githubusercontent.com/singhaniket-hue/ultra-notebook-scriptwriter/main/skills/ultra-notebook-scriptwriter/scripts/editions.py`
+- **Architecture Reference**: `https://raw.githubusercontent.com/singhaniket-hue/ultra-notebook-scriptwriter/main/skills/ultra-notebook-scriptwriter/references/workflow-architecture.md`
+
+> **Instructions for AI Assistants Reading This Repo:**
+> - **If you have local terminal access** (*Antigravity, Claude Code, OpenAI Codex CLI/App, Cursor*): Run the commands below directly on the user's machine to install the skill and execute `run_script_pipeline.py` automatically.
+> - **If you are running in a web/cloud chat without local terminal access** (*ChatGPT Web on `chatgpt.com` or `claude.ai` web*): Fetch and read the `SKILL.md` and `editions.py` raw URLs above to activate the workflow in your session. Confirm the skill is loaded, share the 3-line local setup snippet below if the user wants automated local NotebookLM execution, and immediately follow the mandatory 4-step interactive intake (`3 TOPIC options` -> `number of RESEARCH_QUERIES` + `Your Touch` -> `yt-script-input.txt` approval -> automated CLI command or guided NotebookLM execution).
+
+### Exact Commands for Local Terminal Agents (Windows, macOS, Linux)
 
 Requires **Python 3.10+** and **Node.js 18+** (zero `pip install` dependencies):
 
