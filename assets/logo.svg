@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2A2E"/>
+      <stop offset="100%" stop-color="#163F46"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% safe margin baked in (26px inset) -->
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="url(#bg)" stroke="#38BDF8" stroke-width="4" stroke-opacity="0.45"/>
+  <!-- Notebook spine & pages -->
+  <rect x="66" y="62" width="102" height="132" rx="14" fill="#F8FAFC"/>
+  <rect x="66" y="62" width="20" height="132" rx="8" fill="#38BDF8"/>
+  <line x1="100" y1="92" x2="150" y2="92" stroke="#0F2A2E" stroke-width="7" stroke-linecap="round"/>
+  <line x1="100" y1="116" x2="150" y2="116" stroke="#0F2A2E" stroke-width="7" stroke-linecap="round" stroke-opacity="0.7"/>
+  <line x1="100" y1="140" x2="136" y2="140" stroke="#0F2A2E" stroke-width="7" stroke-linecap="round" stroke-opacity="0.5"/>
+  <!-- Play badge -->
+  <circle cx="168" cy="166" r="32" fill="url(#accent)" stroke="#0F2A2E" stroke-width="6"/>
+  <polygon points="160,151 160,181 184,166" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,52 @@
+# ============================================================
+# Ultra Notebook Scriptwriter — Standard Documentary Input
+# Style: standard (Full Research-Based Documentary v2)
+# ============================================================
+
+[STYLE]
+standard
+
+[TARGET_MINUTES]
+30
+
+[TOPIC]
+Exposing the GTA 6 Moral Panic: Selective Outrage, Cherry-Picked 2003 Anecdotes, and What Crime & Psychology Data Actually Show
+
+[YOUR_TOUCH]
+- Selective outrage: Violent cinema like Gangs of Wasseypur gets praised when it fits a narrative, while GTA 6 and Dhurandhar violence are attacked when they do not.
+- Opening a GTA 6 critique with a 23-year-old 2003 incident shows backwards agenda-driven cherry-picking — and the real takeaway from 2003 is keeping real firearms locked away from minors, not blaming a video game.
+- Empirical psychology shows youth violence is driven by childhood neglect, social isolation, and trauma — not playing video games.
+- Examine actual youth violent crime trends following major GTA releases rather than vague "not good for children" claims.
+- GTA is rated 18+; if minors in India are playing on an 80,000 INR PS5 + GTA 6 setup bought by their parents, accountability belongs with parental supervision, not game developers.
+
+[SOURCES]
+# Optional YouTube video URLs, web articles, or local file paths
+
+[NUM_RESEARCH_QUERIES]
+5
+
+[RESEARCH_QUERIES]
+2003 Devin Moore Fayette Alabama GTA lawsuit court findings firearm access vs video game causation
+Longitudinal meta-analyses Christopher Ferguson APA youth violence risk factors childhood neglect social isolation trauma vs violent video games
+US and global youth violent crime rate trends before and after major Grand Theft Auto launches empirical criminology studies
+Selective moral panic in Indian media cinema violence Gangs of Wasseypur vs video game censorship and ESRB PEGI 18+ age rating enforcement
+Indian console gaming market PS5 pricing demographics and parental responsibility for 18+ rated games
+
+[NUM_SECTIONS]
+5
+
+[SECTION_TITLES]
+The 2003 Cherry-Pick - How Agenda-Driven Research Manufactures a Moral Panic
+Cinema vs Controllers - Why Violence Is Art in Wasseypur Set-Pieces Bugged in GTA 6
+What Actually Makes Youth Violent - Neglect, Isolation, and Trauma vs Pixels
+The Crime-Rate Test - What Happened to Real-World Violence Every Time GTA Launched
+The 80,000 Rupee Question - 18+ Ratings, Parental Accountability, and Adult Creative Freedom
+
+[GENERATE_ARTIFACTS]
+yes
+
+[GENERATE_AUDIO]
+no
+
+[GENERATE_HINGLISH]
+yes

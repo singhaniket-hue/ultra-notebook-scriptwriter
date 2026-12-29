@@ -1,0 +1,17 @@
+{
+  "name": "ultra-notebook-scriptwriter",
+  "displayName": "Ultra Notebook Scriptwriter",
+  "version": "1.3.0",
+  "description": "Deep-Research-first YouTube documentary scriptwriting workflow powered by Google NotebookLM (/ultra-notebook) at $0 API cost: proposes 3 TOPIC options from a title, context, or YouTube link, takes query count + optional 'Your Touch' direction, confirms yt-script-input.txt before running Deep Research, and writes the full Standard v2 English + Romanized Hinglish documentary package.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Aniket Singh",
+    "url": "https://github.com/singhaniket-hue"
+  },
+  "repository": "https://github.com/singhaniket-hue/ultra-notebook-scriptwriter",
+  "suggestedPrompts": [
+    "Write a deeply researched YouTube documentary script from this topic or YouTube link using Ultra Notebook Scriptwriter.",
+    "Propose 3 documentary topic angles on my idea, let me add my own points ('Your Touch'), and research it in NotebookLM.",
+    "Check my Google NotebookLM readiness for Ultra Notebook Scriptwriter."
+  ]
+}

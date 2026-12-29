@@ -1,0 +1,31 @@
+# Generated script outputs & test runs
+yt-output/
+duvera-output/
+output/
+outputs/
+test-output/
+test-runs/
+
+# Local secrets, cookies, tokens & browser profiles (NEVER commit)
+.env
+.env.*
+!.env.example
+*cookies*
+*token*
+*secret*
+*credential*
+*storage_state*
+*.har
+profiles/
+.notebook-assistant/
+
+# Python & Node artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
